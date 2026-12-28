@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEMO Explorer XR — Haram Joung</title><meta name="description" content="Four years of ocean footage on a navigable 3D globe, built for RCA Lab's NEMO project with King's College London.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400&family=Geist+Mono:wght@400;500&display=swap">
+<style>:root{--bg:#fff;--gray:#f5f5f7;--ink:#1d1d1f;--body:#424245;--mute:#6e6e73;--line:#d2d2d7;--tint:#ededf0;--sans:"Suisse Int'l","Suisse Intl",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;--w:1248px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+p{margin:0}h1,h2,h3{margin:0;font-weight:500;text-wrap:balance}a{color:inherit}
+.lbl{font-size:13px;line-height:18px;font-weight:500;color:var(--mute)}
+.chip{display:inline-block;font-size:13px;font-weight:500;background:var(--tint);padding:6px 14px;border-radius:999px}
+.gnav{position:sticky;top:0;z-index:20;background:rgba(251,251,253,.8);backdrop-filter:blur(20px);border-bottom:1px solid #e8e8ed}
+.gnav .in{max-width:1296px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:10px 20px}
+.gnav .name{font-weight:500;font-size:17px;text-decoration:none}
+.gnav .links{display:flex;gap:28px}.gnav .links a{font-size:13px;color:var(--body);text-decoration:none}
+@media (max-width:820px){.gnav .links{display:none}}
+.hero{text-align:center;padding:112px 20px 64px;display:grid;justify-items:center;gap:26px}
+.hero h1{font-size:clamp(46px,7.4vw,104px);line-height:1;letter-spacing:-.04em}
+.hero .intro{font-size:clamp(20px,2.1vw,30px);line-height:1.33;font-weight:500;letter-spacing:-.02em;color:var(--mute);max-width:860px}
+.hero-media{padding:0 12px}
+.glance{max-width:1296px;margin:0 auto;padding:72px 20px 24px;display:grid;grid-template-columns:repeat(4,1fr)}
+.glance>div{padding:0 24px 0 28px;border-left:1px solid var(--line);display:grid;gap:6px;align-content:start}
+.glance>div:first-child{padding-left:0;border-left:0}
+.glance .gv{font-size:clamp(20px,1.9vw,28px);line-height:1.25;font-weight:500;letter-spacing:-.02em}
+@media (max-width:820px){.glance{grid-template-columns:1fr 1fr;gap:28px 0}.glance>div:nth-child(3){padding-left:0;border-left:0}}
+.band{padding:136px 20px}.band.alt{background:var(--gray)}
+.wrap{max-width:var(--w);margin:0 auto;display:grid;gap:56px;justify-items:center}
+.sh{display:grid;gap:18px;justify-items:center;text-align:center}
+.sh h2{font-size:clamp(38px,4.6vw,64px);line-height:1.06;letter-spacing:-.035em;max-width:1040px}
+.lead{font-size:clamp(22px,2.1vw,30px);line-height:1.33;font-weight:500;letter-spacing:-.02em;text-align:center;max-width:920px}
+.lead .m{color:var(--mute)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:1040px;width:100%}
+.cols>div{display:grid;gap:14px;align-content:start;color:var(--body)}.cols .lbl{color:var(--ink)}
+@media (max-width:760px){.cols{grid-template-columns:1fr;gap:32px}}
+.cap{font-size:14px;line-height:20px;color:var(--mute);text-align:center;max-width:760px}
+.ph{margin:0 auto;width:100%;max-width:1040px;aspect-ratio:16/9;border-radius:28px;background:var(--tint);display:grid;place-items:center;color:var(--mute);font-size:15px;text-align:center;padding:24px}
+.foot{padding:64px 20px 96px;text-align:center;color:var(--mute);font-size:14px}</style></head><body>
+<nav class="gnav"><div class="in"><a class="name" href="https://hrjoung.cargo.site">Haram Joung</a><div class="links"><a href="#data">Data</a><a href="#demo">Demo</a><a href="#navigation">Navigation</a><a href="#workshops">Workshops</a><a href="#paper">Paper</a></div></div></nav>
+<header class="hero">
+<span class="chip">RCA Lab × King's College London · 2025–2026</span>
+<h1>NEMO Explorer XR</h1>
+<p class="intro">Four years of ocean footage, placed on a 3D globe you can sail through, so ornithologists, ocean experts and designers can explore the same data together.</p>
+</header>
+<div class="hero-media"><div class="row"><div class="ph">[Hero image: VisLab room-scale projection, wide angle]</div></div></div>
+<section class="glance">
+<div><span class="lbl">Role</span><span class="gv">Creative Technologist</span></div>
+<div><span class="lbl">Project</span><span class="gv">New Economic Models for the Ocean (NEMO)</span></div>
+<div><span class="lbl">Tools</span><span class="gv">Unreal Engine 5, Cesium, nDisplay</span></div>
+<div><span class="lbl">Output</span><span class="gv">XR experience, 2 workshops, IS&amp;T EI 2027 paper</span></div>
+</section>
+<section class="band alt" id="data"><div class="wrap"><div class="sh"><span class="lbl">The data</span><h2>1,000+ ocean videos from four years</h2></div>
+<p class="lead">The research team had collected over 1,000 real ocean videos across four years of voyages. <span class="m">We chose the 2021 St Helena voyage, which captured the most seabird movement.</span></p>
+<div class="ph">[Image: video archive / voyage map]</div></div></section>
+<section class="band" id="demo"><div class="wrap"><div class="sh"><span class="lbl">The demo</span><h2>One day first, built to hold all of it</h2></div>
+<p class="lead">We first built a 15–20 minute demo from 30 videos of 16 September 2021. <span class="m">It was designed as a template that the full set of videos can sit on.</span></p>
+<div class="ph">[Image or GIF: demo on the globe]</div></div></section>
+<section class="band alt" id="navigation"><div class="wrap"><div class="sh"><span class="lbl">Navigation</span><h2>Sailing the data on a 3D globe</h2></div>
+<div class="cols"><div><span class="lbl">Georeferencing</span><p>Placed the ship's route and each video at its real position on a Cesium globe in Unreal Engine 5.</p></div>
+<div><span class="lbl">3D mouse</span><p>Built the input pipeline for a SpaceMouse so visitors can fly the globe, synchronised across a 6-node nDisplay projection cluster.</p></div></div>
+<div class="ph">[GIF: freeze, arrow keys, top / earth view, 3D mouse]</div></div></section>
+<section class="band" id="workshops"><div class="wrap"><div class="sh"><span class="lbl">Workshops</span><h2>Two full-day workshops</h2></div>
+<p class="lead">The first with engineers, the second with ornithologists, ocean experts and designers. <span class="m">Participants valued seeing how the birds' routes shifted with conditions; most notes were practical, like making the birds easier to spot.</span></p>
+<div class="ph">[Workshop photos, 21 July]</div></div></section>
+<section class="band alt" id="paper"><div class="wrap"><div class="sh"><span class="lbl">Paper</span><h2>NEMO Explorer XR 1.0</h2></div>
+<p class="lead">Co-author, <i>NEMO Explorer XR 1.0: An ocean-based immersive co-design environment.</i> <span class="m">Submitted to IS&amp;T Electronic Imaging 2027.</span></p>
+<p class="cap">With Dr Bjorn Sommer, Hyeok Choi, Dr Jerry Zidong Lin and Rian Stephens (VisLab).</p></div></section>
+<footer class="foot">Haram Joung · <a href="https://hrjoung.cargo.site">hrjoung.cargo.site</a></footer>
+</body></html>
