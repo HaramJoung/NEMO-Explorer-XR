@@ -78,6 +78,7 @@ body{font-size:17px}.sh h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;lett
 .num{font-size:clamp(28px,2.8vw,40px)}.cols p,.why p,.steps p,.legend div,table{font-size:16px;line-height:1.55}.steps h3{font-size:19px;line-height:1.3;letter-spacing:-.015em}
 .duo{display:flex;gap:20px;width:100%;max-width:1040px;margin:0 auto;align-items:flex-start}.duo .shot{margin:0;width:auto;max-width:none;min-width:0;flex:1018 1 0}.duo .shot+.shot{flex-grow:489.7}.duo img{width:100%;height:auto;display:block}
 .duo.wide{max-width:1248px}.duo.wide .shot{flex-grow:1333}.duo.wide .shot+.shot{flex-grow:1439}
+@media (max-width:760px){.dbr{display:none}}
 @media (max-width:760px){.duo{flex-direction:column;gap:36px}.duo .shot,.duo .shot+.shot{flex:none;width:100%}}
 .paper1{width:100%;max-width:760px;margin:0 auto;background:var(--gray);border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:14px}.paper1 h3{font-size:clamp(22px,2vw,28px);line-height:1.25;letter-spacing:-.025em;font-weight:500;margin:0 0 4px;text-wrap:balance}.paper1 p,.paper2 p{font-size:16px;line-height:1.55;color:var(--body);margin:0}.paper1 .soon{color:var(--mute)}
 .paper2{width:100%;max-width:760px;margin:28px auto 0;padding:0 40px;display:flex;flex-direction:column;gap:6px}.paper2 a{font-size:16px;line-height:1.55;color:var(--ink);text-underline-offset:3px}
@@ -89,7 +90,7 @@ body{font-size:17px}.sh h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1;lett
 <header class="hero">
 <span class="chip">RCA Lab × King's College London · 2025–2026</span>
 <h1>NEMO Explorer XR</h1>
-<p class="intro">A ship filmed the ocean from Greenland to England. We put that voyage on a 3D globe the size of a room, so people from different fields could look for the birds together.</p>
+<p class="intro">A ship filmed the ocean from Greenland to England. <br class="dbr">We put that voyage on a 3D globe the size of a room, so people from different fields could look for the birds together.</p>
 </header>
 <div class="hero-media"><figure class="shot hero-shot"><img src="images/hero-globe.jpg" alt="Two people in 3D glasses in a dark room, looking up at a large projected globe with the voyage drawn as a white line. Title: NEMO, New Economic Models for the Ocean" width="2402" height="1350"><figcaption class="cap">NEMO Explorer XR in the SNAP Visualization Lab, Royal College of Art.</figcaption></figure></div>
 <section class="glance">
